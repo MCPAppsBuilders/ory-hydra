@@ -30,11 +30,17 @@
   },
   "overrides": {
     "@nestjs/core": "11.1.19",
-    "axios": "1.18.1",
+    "axios": "1.20.0",
+    "basic-ftp": "6.2.4",
+    "brace-expansion@1": "1.1.21",
+    "brace-expansion@5": "5.0.12",
     "file-type": "22.0.1",
+    "follow-redirects": "1.16.2",
     "glob": "13.0.6",
+    "ip-address": "10.7.1",
+    "minimatch@10": "11.0.1",
     "path-to-regexp": "8.4.2",
-    "shell-quote": "1.9.0",
+    "shell-quote": "1.11.0",
     "@cypress/request": {
       "form-data": "2.5.6"
     }
