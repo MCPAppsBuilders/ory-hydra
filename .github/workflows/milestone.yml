@@ -17,6 +17,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
+          persist-credentials: true
           token: ${{ secrets.TOKEN_PRIVILEGED }}
       - name: Milestone Documentation Generator
         uses: ory/milestone-action@0d8347b062af50e640f1658e8308ba391664d196 # v0

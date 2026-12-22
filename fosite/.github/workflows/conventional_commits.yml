@@ -25,6 +25,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@a37ce9120846195fa4ece8f58b268e6043cb2f26 # v3
+        with:
+          persist-credentials: false
       - id: config
         uses: ory/ci/conventional_commit_config@3cb627ebb824e846573c7bb6fec511158b51267d # master
         with:
