@@ -14,7 +14,7 @@ require (
 	github.com/dgraph-io/ristretto/v2 v2.4.0
 	github.com/evanphx/json-patch/v5 v5.9.11
 	github.com/fsnotify/fsnotify v1.9.0
-	github.com/go-jose/go-jose/v3 v3.0.5
+	github.com/go-jose/go-jose/v4 v4.1.9
 	github.com/go-openapi/jsonpointer v1.0.2
 	github.com/go-openapi/runtime v0.33.5
 	github.com/go-sql-driver/mysql v1.10.2
